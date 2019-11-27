@@ -1,9 +1,10 @@
-Downloader musics
-# Task
-Download music
-# Functions
-1. start programm
-1. download music
-1. stop programm
-# No functions
-Windows(7+)
+# Purpose:
+* The program is designed to download music from the site https://muzika.vip/
+
+# Functional requirement:
+
+# Non functional requirements:
+* Supported operating systems: Windows 7/8/8. 1/10
+# The requirement to input data:
+
+# The requirement to the output:
